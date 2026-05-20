@@ -34,7 +34,7 @@ To run this project locally, follow these steps:
 
 3. **Get an OpenWeatherMap API Key:**
    - Sign up at [OpenWeatherMap](https://openweathermap.org/) and generate a free API key.
-   - *Note: You may need to replace the API key in `src/SearchBox.jsx` with your own if you want to use a different key or if the provided one is deactivated.*
+   - *Note: You may need to replace the API key in `src/SearchBox.jsx` with your own.*
 
 4. **Run the development server:**
    ```bash
